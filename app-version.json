@@ -1,10 +1,14 @@
 {
-  "version": "1.9.4-dl4",
-  "versionCode": 1082005,
-  "desc": "自改版 dl4：最小改动版——撤掉所有删改/优化类改动（恢复官方原生模块与原有路径），只保留新增功能：源热更新、预置三源、App 内更新、下载功能。修复 dl2/dl3 播放弹窗报错。",
-  "apkUrl": "https://lx.900900.best/lx-music-dl-1.9.4-dl4.apk",
-  "md5": "95b42078463f3162e37c863ecb340f9b",
+  "version": "1.9.4-dl5",
+  "versionCode": 1082006,
+  "desc": "自改版 dl5：新增下载设置——设置-播放设置里可设下载音质（128k/320k/无损FLAC/无损FLAC 24bit，默认320k，取不到自动降级，下载完成提示实际音质）和下载保存位置（应用目录/公共 Music/LXMusic/公共 Download/LXMusic，显示当前路径，公共目录写不进自动改存应用目录）。其余同 dl4。",
+  "apkUrl": "https://lx.900900.best/lx-music-dl-1.9.4-dl5.apk",
+  "md5": "4fce0fb3080b5b587efd161dbd6a7c90",
   "history": [
+    {
+      "version": "1.9.4-dl4",
+      "desc": "自改版 dl4：最小改动版——撤掉所有删改/优化类改动（恢复官方原生模块与原有路径），只保留新增功能：源热更新、预置三源、App 内更新、下载功能。修复 dl2/dl3 播放弹窗报错。"
+    },
     {
       "version": "1.9.4-dl3",
       "desc": "自改版 dl3：修复播放时弹窗报错（undefined is not a function）——Buffer 的 base64 编解码改走纯 JS 实现，歌词/取链不再崩。其余同 dl2：源热更新、预置三源、App 内更新、自动换源优化、下载功能。"
