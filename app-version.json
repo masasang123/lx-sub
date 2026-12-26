@@ -1,10 +1,14 @@
 {
-  "version": "1.9.4-dl3",
-  "versionCode": 1082004,
-  "desc": "自改版 dl3：修复播放时弹窗报错（undefined is not a function）——Buffer 的 base64 编解码改走纯 JS 实现，歌词/取链不再崩。其余同 dl2：源热更新、预置三源、App 内更新、自动换源优化、下载功能。",
-  "apkUrl": "https://lx.900900.best/lx-music-dl-1.9.4-dl3.apk",
-  "md5": "33dcb34589c1ef306efeee7c12709723",
+  "version": "1.9.4-dl4",
+  "versionCode": 1082005,
+  "desc": "自改版 dl4：最小改动版——撤掉所有删改/优化类改动（恢复官方原生模块与原有路径），只保留新增功能：源热更新、预置三源、App 内更新、下载功能。修复 dl2/dl3 播放弹窗报错。",
+  "apkUrl": "https://lx.900900.best/lx-music-dl-1.9.4-dl4.apk",
+  "md5": "95b42078463f3162e37c863ecb340f9b",
   "history": [
+    {
+      "version": "1.9.4-dl3",
+      "desc": "自改版 dl3：修复播放时弹窗报错（undefined is not a function）——Buffer 的 base64 编解码改走纯 JS 实现，歌词/取链不再崩。其余同 dl2：源热更新、预置三源、App 内更新、自动换源优化、下载功能。"
+    },
     {
       "version": "1.9.4-dl2",
       "desc": "自改版 dl2：自定义源热更新、首次启动预置主源/星海/六音、App 更新走自己的渠道、自动换源优化、保留下载功能。（播放弹窗 bug 已在 dl3 修复）"
